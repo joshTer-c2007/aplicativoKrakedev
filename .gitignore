@@ -1,8 +1,8 @@
-# Actividad 8.1: Bloquear la carpeta de configuración [cite: 44]
+# Actividad 8.1: Bloquear la carpeta de configuración
 ConfiguraciónIDE/
 
-# Actividad 8.2: Excluir los .png de la carpeta de evidencias [cite: 45]
+# Actividad 8.2: Excluir los .png de la carpeta de evidencias
 Evidencias\Del\Desarrollo/*.png
 
-# Actividad 8.3: Excluir el archivo Manual.txt [cite: 46]
+# Actividad 8.3: Excluir el archivo Manual.txt
 Manual.txt
